@@ -37,7 +37,7 @@ ENROLLMENT (수강신청)
 - ``UNIQUE``, ``CHECK`` 제약조건  
 - ``SEQUENCE``를 이용한 기본키 관리
 
-> 📄 자세한 내용은 첨부된 [DDL.sql](https://github.com/ansunghae/database/DDL.sql) 스크립트 파일 참조
+> 📄 자세한 내용은 첨부된 [DDL.sql](https://github.com/ansunghae/database/blob/main/DDL.sql) 스크립트 파일 참조
 
 ## 5. SQL 문제구성 (DML)
 본 프로젝트에서는 데이터베이스 활용 능력을 확인하기 위해
